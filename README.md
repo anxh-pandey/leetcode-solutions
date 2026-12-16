@@ -6,6 +6,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -114,6 +115,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -422,6 +424,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0169-majority-element) |
 | [0307-range-sum-query-mutable](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0307-range-sum-query-mutable) |
 ## Binary Indexed Tree
