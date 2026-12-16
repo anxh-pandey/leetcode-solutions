@@ -9,6 +9,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0011-container-with-most-water](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -63,6 +64,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
@@ -265,6 +267,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0268-missing-number) |
@@ -446,4 +449,12 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0169-majority-element) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
