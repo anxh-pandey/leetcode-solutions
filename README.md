@@ -16,6 +16,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0136-single-number](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
@@ -188,6 +189,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0110-balanced-binary-tree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -208,6 +210,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0733-flood-fill) |
@@ -342,6 +345,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [2965-find-missing-and-repeated-values](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -396,6 +400,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [1584-min-cost-to-connect-all-points](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
