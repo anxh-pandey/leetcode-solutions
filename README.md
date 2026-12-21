@@ -22,6 +22,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0287-find-the-duplicate-number](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0307-range-sum-query-mutable](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0496-next-greater-element-i](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0496-next-greater-element-i) |
+| [0695-max-area-of-island](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0705-design-hashset](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0733-flood-fill](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1004-max-consecutive-ones-iii](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -197,6 +198,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0543-diameter-of-binary-tree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
+| [0695-max-area-of-island](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -213,6 +215,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
@@ -346,6 +349,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [2965-find-missing-and-repeated-values](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -402,6 +406,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | ------- |
 | [0200-number-of-islands](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [1584-min-cost-to-connect-all-points](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Minimum Spanning Tree
