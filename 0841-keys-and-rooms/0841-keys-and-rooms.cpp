@@ -16,7 +16,6 @@ public:
                     }
                 }
             }
-            vis[n]=true;
         }
         for(int i=0;i<vis.size();i++){
             if(vis[i]==0){
