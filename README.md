@@ -29,6 +29,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1584-min-cost-to-connect-all-points](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2965-find-missing-and-repeated-values](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anxh-pandey/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -204,6 +205,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0841-keys-and-rooms](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -222,6 +224,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0841-keys-and-rooms](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Binary Tree
 |  |
 | ------- |
@@ -355,6 +358,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0695-max-area-of-island](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2965-find-missing-and-repeated-values](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Shortest Path
 |  |
@@ -412,6 +416,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0695-max-area-of-island](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [1584-min-cost-to-connect-all-points](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
