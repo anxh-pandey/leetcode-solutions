@@ -52,6 +52,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [3870-count-commas-in-range](https://github.com/anxh-pandey/leetcode-solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anxh-pandey/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/anxh-pandey/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/anxh-pandey/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/anxh-pandey/leetcode-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [3894-traffic-signal-color](https://github.com/anxh-pandey/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -483,4 +485,8 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/anxh-pandey/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
