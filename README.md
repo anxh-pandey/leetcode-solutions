@@ -269,6 +269,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [1004-max-consecutive-ones-iii](https://github.com/anxh-pandey/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -301,6 +302,7 @@ A collection of my LeetCode solutions and Data Structures &amp; Algorithms pract
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/anxh-pandey/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 ## Doubly-Linked List
 |  |
